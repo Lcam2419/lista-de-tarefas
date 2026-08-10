@@ -25,10 +25,6 @@ Este projeto faz parte da minha evolução nos estudos de desenvolvimento Front-
 
 O principal foco foi utilizar JavaScript para criar uma aplicação interativa, trabalhando com manipulação de elementos HTML, eventos e lógica de programação.
 
-## 📸 Preview
-
-![Preview do projeto](preview.png)
-
 ## 👨‍💻 Autor
 
 Lucas Alexandre
