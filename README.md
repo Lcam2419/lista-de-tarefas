@@ -1,5 +1,11 @@
 # 📋 Lista de Tarefas
 
+
+# link para accessar
+
+<a>https://lcam2419.github.io/lista-de-tarefas/<a>
+
+
 Aplicação web de lista de tarefas desenvolvida com HTML, CSS e JavaScript.
 
 O projeto foi desenvolvido com o objetivo de praticar JavaScript, manipulação do DOM, eventos e interação dinâmica com a página.
